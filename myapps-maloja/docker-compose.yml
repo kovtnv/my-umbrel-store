@@ -3,7 +3,7 @@ version: "3.7"
 services:
   app_proxy:
     environment:
-      APP_HOST: myapps-maloja-server-1
+      APP_HOST: myapps-maloja_server_1
       APP_PORT: 42010
 
   server:
