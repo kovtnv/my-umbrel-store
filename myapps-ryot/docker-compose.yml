@@ -1,0 +1,19 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: myapps-ryot-server-1
+      APP_PORT: 8000
+
+  server:
+    image: ghcr.io/ignisda/ryot:latest
+    restart: on-failure
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      DATABASE_URL: sqlite:/data/ryot.db
+      TZ: Europe/Moscow
+      MOVIES_AND_SHOWS_TMDB_LOCALE: ru
+      MOVIES_AND_SHOWS_TMDB_ACCESS_TOKEN: eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiN2IyNzUxNzQ5ZDk2Yzg5NTRhZGZhZDgyOGI2NDVkNCIsIm5iZiI6MTc5NzE3NTk2My45MTYsInN1YiI6IjZiMWViYTliNjAwMGM1NGQ5NDUzODUwZSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.4P8_i8tJx21NuIPLbKQza7wE17JVmEZOu_FTC1rbByA
+      USERS_ALLOW_REGISTRATION: "true"
