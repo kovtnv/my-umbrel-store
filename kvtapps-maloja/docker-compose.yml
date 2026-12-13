@@ -1,0 +1,17 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: kvtapps-maloja_server_1
+      APP_PORT: 42010
+
+  server:
+    image: krateng/maloja:latest
+    restart: on-failure
+    volumes:
+      - ${APP_DATA_DIR}/data:/mlj
+    environment:
+      MALOJA_DATA_DIRECTORY: /mlj
+      TZ: Europe/Moscow
+      MALOJA_FORCE_PASSWORD: changeme
