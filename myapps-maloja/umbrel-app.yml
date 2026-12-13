@@ -11,7 +11,7 @@ website: https://github.com/krateng/maloja
 dependencies: []
 repo: https://github.com/krateng/maloja
 support: https://github.com/krateng/maloja/issues
-port: 42010
+port: 8420
 gallery: []
 path: ""
 defaultUsername: ""
