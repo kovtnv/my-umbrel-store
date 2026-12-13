@@ -8,6 +8,7 @@ description: >-
   Maloja is a self-hosted music scrobble database to create personal listening statistics and charts.
 developer: Krateng
 website: https://github.com/krateng/maloja
+dependencies: []
 repo: https://github.com/krateng/maloja
 support: https://github.com/krateng/maloja/issues
 port: 42010
@@ -15,3 +16,6 @@ gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: "changeme"
+releaseNotes: ""
+submitter: Personal Store
+submission: https://github.com/krateng/maloja
