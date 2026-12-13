@@ -9,6 +9,8 @@ services:
   server:
     image: krateng/maloja:latest
     restart: on-failure
+    ports:
+      - "18420:42010"
     volumes:
       - ${APP_DATA_DIR}/data:/mlj
     environment:
