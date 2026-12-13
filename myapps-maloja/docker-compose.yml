@@ -2,6 +2,8 @@ version: "3.7"
 
 services:
   app_proxy:
+    image: getumbrel/app-proxy:1.0.0
+    restart: on-failure
     environment:
       APP_HOST: myapps-maloja_server_1
       APP_PORT: 42010
@@ -14,4 +16,4 @@ services:
     environment:
       MALOJA_DATA_DIRECTORY: /mlj
       TZ: Europe/Moscow
-      MALOJA_FORCE_PASSWORD: changeme
+      MALOJA_FORCE_PASSWORD: "changeme"
