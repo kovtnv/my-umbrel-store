@@ -3,7 +3,7 @@ version: "3.7"
 services:
   app_proxy:
     environment:
-      APP_HOST: kvtapps-ryot_server_1
+      APP_HOST: kvtapps-ryot-server-1
       APP_PORT: 8000
 
   server:
