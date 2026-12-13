@@ -4,7 +4,7 @@ services:
   app_proxy:
     environment:
       APP_HOST: myapps-maloja-server-1
-      APP_PORT: 8420
+      APP_PORT: 42010
 
   server:
     image: krateng/maloja:latest
