@@ -8,6 +8,7 @@ description: >-
   Roll your own tracker for movies, shows, video games, books, audiobooks and music.
 developer: IgnisDa
 website: https://ryot.io
+dependencies: []
 repo: https://github.com/IgnisDa/ryot
 support: https://github.com/IgnisDa/ryot/issues
 port: 8000
@@ -15,3 +16,6 @@ gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
+releaseNotes: ""
+submitter: Personal Store
+submission: https://github.com/IgnisDa/ryot
